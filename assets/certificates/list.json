@@ -1,0 +1,38 @@
+[
+  {
+    "file": "c_sharp_basic certificate.pdf",
+    "href": "assets/certificates/c_sharp_basic%20certificate.pdf",
+    "type": "pdf",
+    "title": "c sharp basic certificate"
+  },
+  {
+    "file": "javascript_basic certificate.pdf",
+    "href": "assets/certificates/javascript_basic%20certificate.pdf",
+    "type": "pdf",
+    "title": "javascript basic certificate"
+  },
+  {
+    "file": "java_basic certificate.pdf",
+    "href": "assets/certificates/java_basic%20certificate.pdf",
+    "type": "pdf",
+    "title": "java basic certificate"
+  },
+  {
+    "file": "NSTP Safety.jpg",
+    "href": "assets/certificates/NSTP%20Safety.jpg",
+    "type": "image",
+    "title": "NSTP Safety"
+  },
+  {
+    "file": "react_basic certificate.pdf",
+    "href": "assets/certificates/react_basic%20certificate.pdf",
+    "type": "pdf",
+    "title": "react basic certificate"
+  },
+  {
+    "file": "sql_basic certificate.pdf",
+    "href": "assets/certificates/sql_basic%20certificate.pdf",
+    "type": "pdf",
+    "title": "sql basic certificate"
+  }
+]

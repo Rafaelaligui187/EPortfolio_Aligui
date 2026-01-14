@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rafael Aligui | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <h2 class="logo">RAFA</h2>
+
+  <!-- Hamburger -->
+  <div class="menu-toggle" role="button" aria-expanded="false" aria-controls="nav-menu" tabindex="0">
+    ☰
+  </div>
+
+  <nav id="nav-menu">
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#education">Educational Background</a>
+    <a href="#skills">Technical Skills</a>
+    <a href="#projects">Projects & Capstone</a>
+    <a href="#ojt">OJT / Internship</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#reflection">Reflection</a>
+    <a href="#contact">Resume & Contact</a>
+    <a href="#declaration">Declaration</a>
+  </nav>
+</header>
+
+
+<!-- HOME / HERO -->
+<section id="home" class="hero">
+  <div class="hero-text">
+    <h4>Hi there! I'm Rafael Aligui</h4>
+    <h1 style="font-size: 50px;">Web Developer</h1>
+    <p style="font-size: 25px;">Aspiring IT Professional | Web Development & IT Support</p>
+  </div>
+
+  <div class="hero-img">
+    <img src="assets/ReverseProf.png" alt="Rafael">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <h2 style="font-size: 50px;">About Me</h2>
+  <p>
+    I am a Bachelor of Science in Information Technology student with a strong interest in web development and IT support. Throughout my academic journey, I have gained foundational knowledge in programming, database management, and computer troubleshooting. I am eager to continuously improve my skills, learn new technologies, and apply my knowledge in real-world environments. My goal is to become a competent IT professional who can contribute effectively to an organization.
+  </p>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section">
+  <h2 style="font-size: 50px;">Educational Background</h2>
+  <ul>
+    <li>Elementary — Bato Elementary School — 2016–2017</li>
+    <li>Junior High — (Junior High School)</li>
+    <li>Senior High — Bato National High School (TVL / ICT Strand) — 2022–2023</li>
+    <li>College — Consolatrix College of Toledo City, Inc. — Bachelor of Science in Information Technology — Present</li>
+  </ul>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <h2 style="font-size: 50px;">Technical skills</h2>
+
+  <div class="grid">
+    <div>
+      <h4>Programming Languages</h4>
+      <ul>
+        <li>Java</li>
+        <li>JavaScript</li>
+        <li>PHP</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Web Development</h4>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Basic Responsive Design</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Databases</h4>
+      <ul>
+        <li>MySQL</li>
+        <li>MongoDB</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Tools & Platforms</h4>
+      <ul>
+        <li>Visual Studio Code</li>
+        <li>GitHub</li>
+        <li>Canva</li>
+        <li>Microsoft Office</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <h2 style="font-size: 50px;">Projects & Capstone</h2>
+  <article class="project">
+    <h3>Memoria</h3>
+    <p><strong>Role:</strong> Backend Developer</p>
+    <p><strong>Technologies:</strong> Frontend: TypeScript & JavaScript — UI: Tailwind CSS — Database: MongoDB — Backend: Next.js / Node</p>
+    <p>Memoria is a web-based digital yearbook for Consolatrix College of Toledo City, Inc. It is handy for alumni and students to see memorable events, achievements, and milestones online. Memoria differs from printed yearbooks because it is easy to navigate through academic years, departments, and special events. Its scalability makes it easy to develop further and integrate with school systems without sacrificing its original intention as a viewing platform.</p>
+  </article>
+  <img src="assets/MemoriaScreenshot.PNG"/>
+  <p>Project source: <a href="https://github.com/Rafaelaligui187/Memoria.git" target="_blank" style="color: blue">View</a></p>
+  <p>Demo Video: <a href="https://www.youtube.com/watch?v=UNYiTqA8LA0" target="_blank" style="color: blue;">Watch</a></p>
+</section>
+
+<!-- OJT -->
+<section id="ojt" class="section">
+  <h2 style="font-size: 50px;">OJT / Internship</h2>
+  <p><strong>Company:</strong> Toledo City Water District</p>
+  <p><strong>Duration:</strong> June 30, 2023 — October 03, 2023</p>
+  <p><strong>Position:</strong> IT Intern</p>
+  <h4>Tasks & Responsibilities</h4>
+  <ul>
+    <li>Assisted in basic computer troubleshooting</li>
+    <li>Installed and updated software applications</li>
+    <li>Helped in organizing computer files and records</li>
+    <li>Provided basic technical support</li>
+    <li>Assisted in processing water bills</li>
+  </ul>
+  <h4>Tools Used</h4>
+  <ul>
+    <li>Windows OS</li>
+    <li>Google Workspace</li>
+  </ul>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="section">
+  <h2 style="font-size: 50px;">Certifications & Trainings</h2>
+  <p>(Click an item to open — images open in a lightbox; PDFs will open in a new tab)</p>
+
+  <div id="cert-gallery" class="cert-gallery">
+    <div class="gallery-loading">Loading certificates…</div>
+  </div>
+  <noscript class="muted">Enable JavaScript or run the generator to create `assets/certificates/list.json` to see certificates.</noscript>
+</section> 
+
+<!-- REFLECTION -->
+<section id="reflection" class="section">
+  <h2 style="font-size: 50px;">Reflection / Learning journey</h2>
+  <p>As an IT student, I faced challenges that helped me grow academically and personally. Through my subjects, projects, and activities, I learned time management, problem solving, and adaptability. These experiences continue to motivate me to improve my skills and prepare for a future career in the IT industry.</p>
+
+  <h3>OJT Reflection</h3>
+  <p>My OJT experience allowed me to apply the concepts I learned in school to actual workplace tasks. I learned the importance of responsibility, teamwork, and communication — the experience improved my confidence and enhanced my basic technical and interpersonal skills.</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <h2 style="font-size: 50px;">Resume & Contact</h2>
+  <p>Resume: <a href="assets/Rafael_Aligui_resume_IT_Resume.docx.pdf" target="_blank" rel="noopener noreferrer" style="color: blue">Downloadable PDF</a></p>
+  <p>Email: <a href="mailto:aliguirafael@gmail.com">aliguirafael@gmail.com</a></p>
+  <p>GitHub: <a href="https://github.com/Rafaelaligui187" target="_blank" rel="noopener noreferrer" style="color: blue">Visit</a></p>
+  <p>Facebook / LinkedIn: To be added</p>
+</section>
+
+<!-- DECLARATION -->
+<footer id="declaration" class="footer">
+  <h2 style="font-size: 50px;">Declaration & Ethics</h2>
+  <p>
+    I hereby declare that all information, projects, and contents presented in this e-portfolio are my original work. Proper acknowledgment has been given where necessary. This portfolio is created in compliance with academic honesty and data privacy policies.
+  </p>
+</footer>
+
+<!-- Lightbox element (hidden by default) -->
+<div id="lightbox" class="lightbox" aria-hidden="true">
+  <button class="lb-close" aria-label="Close">×</button>
+  <div class="lb-content">
+    <img id="lb-image" src="" alt="" />
+    <div id="lb-caption" class="lb-caption"></div>
+  </div>
+</div>
+
+<script>
+  // Mobile nav toggle + lightbox + tap animations
+  (function(){
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navMenu = document.getElementById('nav-menu');
+
+    if(menuToggle && navMenu){
+      function toggleMenu(){
+        const isActive = navMenu.classList.toggle('active');
+        menuToggle.setAttribute('aria-expanded', String(isActive));
+        menuToggle.classList.toggle('open', isActive);
+      }
+
+      menuToggle.addEventListener('click', toggleMenu);
+      menuToggle.addEventListener('keydown', function(e){ if(e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleMenu(); } });
+
+      // visual press feedback on hamburger
+      menuToggle.addEventListener('mousedown', ()=> menuToggle.classList.add('is-pressed'));
+      menuToggle.addEventListener('mouseup', ()=> setTimeout(()=>menuToggle.classList.remove('is-pressed'),80));
+      menuToggle.addEventListener('touchstart', ()=> menuToggle.classList.add('is-pressed'));
+      menuToggle.addEventListener('touchend', ()=> setTimeout(()=> menuToggle.classList.remove('is-pressed'),80));
+
+      // Close the mobile menu and center-scroll when any nav link is clicked
+      document.querySelectorAll('#nav-menu a').forEach(a => {
+        a.addEventListener('click', (e) => {
+          // brief press animation for touch/keyboard
+          a.classList.add('is-pressed');
+          setTimeout(()=> a.classList.remove('is-pressed'), 140);
+
+          // center the target section in the viewport for in-page links
+          const href = a.getAttribute('href') || '';
+          if(href.startsWith('#')){
+            e.preventDefault();
+            const id = href.slice(1);
+            const target = document.getElementById(id);
+            if(target){
+              target.scrollIntoView({ behavior: 'smooth', block: 'center', inline: 'nearest' });
+              // update the URL hash without jumping
+              history.pushState(null, '', '#' + id);
+            }
+          }
+
+          if(navMenu.classList.contains('active')){
+            navMenu.classList.remove('active');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.classList.remove('open');
+          }
+        });
+
+        // touch feedback
+        a.addEventListener('touchstart', ()=> { a.classList.add('is-pressed'); });
+        a.addEventListener('touchend', ()=> { setTimeout(()=> a.classList.remove('is-pressed'), 120); });
+      });
+    }
+
+    // Lightbox for certificate images
+    const lightbox = document.getElementById('lightbox');
+    const lbImage = document.getElementById('lb-image');
+    const lbCaption = document.getElementById('lb-caption');
+    const lbClose = document.querySelector('.lb-close');
+
+    function openLightbox(src, caption){
+      lbImage.src = src;
+      lbImage.alt = caption || 'Certificate image';
+      lbCaption.textContent = caption || '';
+      lightbox.classList.add('open');
+      lightbox.setAttribute('aria-hidden','false');
+      lbClose.focus();
+    }
+
+    function closeLightbox(){
+      lightbox.classList.remove('open');
+      lightbox.setAttribute('aria-hidden','true');
+      lbImage.src = '';
+    }
+
+    // Function to render certificates from list.json
+    async function renderCertificates(){
+      const gallery = document.getElementById('cert-gallery');
+      try{
+        const res = await fetch('assets/certificates/list.json', { cache: 'no-store' });
+        if(!res.ok) throw new Error('list.json not found');
+        const list = await res.json();
+        gallery.innerHTML = '';
+
+        list.forEach(item => {
+          const card = document.createElement('div');
+          card.className = 'cert-card' + (item.type === 'pdf' ? ' pdf' : '');
+
+          const a = document.createElement('a');
+          a.href = item.href;
+          a.setAttribute('title', item.title);
+
+          if(item.type === 'image'){
+            a.dataset.type = 'image';
+            a.dataset.title = item.title;
+            const img = document.createElement('img');
+            img.src = item.href;
+            img.alt = item.title;
+            a.appendChild(img);
+            const cap = document.createElement('div'); cap.className = 'caption'; cap.textContent = item.title; a.appendChild(cap);
+          } else if(item.type === 'pdf'){
+            a.target = '_blank';
+            a.rel = 'noopener noreferrer';
+            const pdfIcon = document.createElement('div'); pdfIcon.className = 'pdf-icon'; pdfIcon.setAttribute('aria-hidden','true'); pdfIcon.textContent = 'PDF';
+            const cap = document.createElement('div'); cap.className = 'caption'; cap.textContent = item.title;
+            a.appendChild(pdfIcon); a.appendChild(cap);
+          } else {
+            const cap = document.createElement('div'); cap.className = 'caption'; cap.textContent = item.title; a.appendChild(cap);
+          }
+
+          card.appendChild(a);
+          gallery.appendChild(card);
+        });
+
+        // attach lightbox handlers to newly added image links
+        document.querySelectorAll('.cert-gallery a[data-type="image"]').forEach(a => {
+          a.addEventListener('click', function(e){
+            e.preventDefault();
+            const href = a.getAttribute('href');
+            const title = a.getAttribute('data-title') || '';
+            openLightbox(href, title);
+          });
+
+          // press feedback for image cards
+          a.addEventListener('mousedown', ()=> a.classList.add('is-pressed'));
+          a.addEventListener('mouseup', ()=> setTimeout(()=> a.classList.remove('is-pressed'), 120));
+          a.addEventListener('touchstart', ()=> a.classList.add('is-pressed'));
+          a.addEventListener('touchend', ()=> setTimeout(()=> a.classList.remove('is-pressed'), 120));
+        });
+
+      }catch(err){
+        console.warn('Could not load certificates:', err.message);
+        gallery.innerHTML = '<div class="muted">No certificates found. Run <code>node scripts/generate-certs.js</code> to create <code>assets/certificates/list.json</code>, or add items manually.</div>';
+      }
+    }
+
+    // Render on load
+    renderCertificates();
+
+    lightbox.addEventListener('click', function(e){
+      if(e.target === this || e.target === lbClose) closeLightbox();
+    });
+
+    document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox(); });
+
+    /* ---------- Nav underline + scroll-spy ---------- */
+    (function(){
+      const navEl = document.getElementById('nav-menu');
+      if(!navEl) return;
+
+      const anchors = Array.from(navEl.querySelectorAll('a[href^="#"]'));
+
+      // create underline element
+      const underline = document.createElement('div');
+      underline.className = 'nav-underline';
+      navEl.appendChild(underline);
+
+      function moveUnderlineTo(link){
+        if(!link) return;
+        const rect = link.getBoundingClientRect();
+        const navRect = navEl.getBoundingClientRect();
+        underline.style.left = (rect.left - navRect.left) + 'px';
+        underline.style.width = rect.width + 'px';
+        underline.style.opacity = '1';
+      }
+
+      function hideUnderline(){ underline.style.opacity = '0'; underline.style.width = '0'; }
+
+      // Click to activate (desktop)
+      anchors.forEach(a => {
+        a.addEventListener('click', (e) => {
+          if(window.innerWidth <= 900) return; // no underline behavior on mobile
+          anchors.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          moveUnderlineTo(a);
+        });
+      });
+
+      // Scroll spy using IntersectionObserver
+      const sections = anchors.map(a => document.getElementById(a.hash.slice(1))).filter(Boolean);
+      if(sections.length){
+        const io = new IntersectionObserver((entries)=>{
+          entries.forEach(entry=>{
+            if(entry.isIntersecting){
+              const id = entry.target.id;
+              anchors.forEach(a => a.classList.toggle('active', a.hash === '#'+id));
+              const active = navEl.querySelector('a.active');
+              if(active && window.innerWidth > 900) moveUnderlineTo(active);
+            }
+          });
+        }, { threshold: 0.5 });
+
+        sections.forEach(s => io.observe(s));
+      }
+
+      // ensure underline is placed on load and resize
+      function placeInitial(){
+        const active = navEl.querySelector('a.active') || navEl.querySelector('a[href="#home"]');
+        if(active && window.innerWidth > 900) moveUnderlineTo(active); else hideUnderline();
+      }
+
+      window.addEventListener('load', placeInitial);
+      window.addEventListener('resize', placeInitial);
+
+      // also update underline on click (when user chooses a link)
+      anchors.forEach(a => a.addEventListener('click', ()=>{ if(window.innerWidth > 900) moveUnderlineTo(a); }));
+
+    })();
+
+  })();
+</script>
+
+</body>
+</html>
